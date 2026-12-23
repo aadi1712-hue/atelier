@@ -1,1 +1,16 @@
-
+{
+  "name": "ATELIER — Wardrobe & Style Studio",
+  "short_name": "ATELIER",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#09090B",
+  "theme_color": "#09090B",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/892/892458.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
